@@ -1,5 +1,5 @@
 {
-  "version": "11.2.0",
-  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.2.0/RINGANIN-Portable.exe",
-  "notes": "Cetak label step 5, barcode Code 128 Auto dan UPC-A asli bisa ditembak scanner, opsi cetak otomatis."
+  "version": "11.3.0",
+  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.3.0/RINGANIN-Portable.exe",
+  "notes": "Barcode label lebih lebar dan lebih gampang ditembak scanner."
 }
