@@ -1,5 +1,5 @@
 {
-  "version": "11.11.0",
-  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.11.0/RINGANIN-Portable.exe",
-  "notes": "v11.11 modul barcode X Dimension 2 seperti LabelSoft. v11.10 IMEI2 tukar Serial. v11.9 cetak dinaikkan. v11.8 mode 1 IMEI. v11.7 pop-up auto print hilang."
+  "version": "11.12.0",
+  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.12.0/RINGANIN-Portable.exe",
+  "notes": "v11.12 auto print sebelum auto mati. v11.11 barcode X Dimension 2. v11.10 IMEI2 tukar Serial. v11.9 cetak dinaikkan. v11.8 mode 1 IMEI."
 }
