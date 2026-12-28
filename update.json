@@ -1,5 +1,5 @@
 {
-  "version": "11.12.0",
-  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.12.0/RINGANIN-Portable.exe",
-  "notes": "v11.12 auto print sebelum auto mati. v11.11 barcode X Dimension 2. v11.10 IMEI2 tukar Serial. v11.9 cetak dinaikkan. v11.8 mode 1 IMEI."
+  "version": "11.13.0",
+  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.13.0/RINGANIN-Portable.exe",
+  "notes": "v11.13 jarak baris label dirapetin. v11.12 auto print sebelum auto mati. v11.11 barcode X Dimension 2. v11.10 IMEI2 tukar Serial."
 }
