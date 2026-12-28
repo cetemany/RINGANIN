@@ -1,5 +1,5 @@
 {
-  "version": "11.4.0",
-  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.4.0/RINGANIN-Portable.exe",
-  "notes": "Posisi print label disamakan dengan preview, barcode lebih lebar dan rapi."
+  "version": "11.5.0",
+  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.5.0/RINGANIN-Portable.exe",
+  "notes": "Label clone per seri diterapkan, IMEI/MEID selalu pojok kiri bawah, tanpa logo."
 }
