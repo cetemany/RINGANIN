@@ -1,5 +1,5 @@
 {
-  "version": "11.8.0",
-  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.8.0/RINGANIN-Portable.exe",
-  "notes": "Mode 1 IMEI tidak lagi dianggap iPhone X ke bawah, preview desain sesuai seri."
+  "version": "11.9.0",
+  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.9.0/RINGANIN-Portable.exe",
+  "notes": "v11.9 posisi cetak dinaikkan, desain sesuai seri. v11.8 mode 1 IMEI. v11.7 pop-up auto print hilang. v11.5 label clone per seri. v11.4 barcode lebih lebar."
 }
