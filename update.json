@@ -1,5 +1,1 @@
-{
-  "version": "11.13.0",
-  "url": "https://github.com/cetemany/RINGANIN/releases/download/v11.13.0/RINGANIN-Portable.exe",
-  "notes": "v11.13 jarak baris label dirapetin. v11.12 auto print sebelum auto mati. v11.11 barcode X Dimension 2. v11.10 IMEI2 tukar Serial."
-}
+{"version":"11.16.0","url":"https://github.com/cetemany/RINGANIN/releases/download/v11.16.0/RINGANIN-Portable.exe","notes":"v11.16 rollback diperbaiki. v11.15 menu Update: Cek update + Balik versi sebelumnya. v11.14 header label diturunkan."}
